@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 3</title>
+</head>
+<body>
+
+<h2>Upcoming Events</h2>
+
+<div id="events"></div>
+
+<script>
+    const events = [
+        { name: "Music Night", seats: 10, upcoming: true },
+        { name: "Food Festival", seats: 0, upcoming: true },
+        { name: "Old Event", seats: 20, upcoming: false }
+    ];
+
+    events.forEach(event => {
+        if (event.upcoming && event.seats > 0) {
+            document.getElementById("events").innerHTML +=
+                `<p>${event.name}</p>`;
+        }
+    });
+
+    try {
+        let seats = 5;
+
+        if (seats <= 0) {
+            throw "No seats available";
+        }
+
+        console.log("Registration Successful");
+    }
+    catch(error) {
+        console.log(error);
+    }
+</script>
+
+</body>
+</html>

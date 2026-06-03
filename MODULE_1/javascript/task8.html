@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 8</title>
+</head>
+<body>
+
+<h2>Event Handling</h2>
+
+<button onclick="register()">Register</button>
+
+<br><br>
+
+<select onchange="filterEvent(this.value)">
+    <option>Music</option>
+    <option>Sports</option>
+</select>
+
+<br><br>
+
+<input type="text" id="search" placeholder="Search Event">
+
+<script>
+    function register() {
+        alert("Registered Successfully");
+    }
+
+    function filterEvent(category) {
+        console.log("Category:", category);
+    }
+
+    document.getElementById("search")
+        .addEventListener("keydown", function() {
+            console.log("Searching...");
+        });
+</script>
+
+</body>
+</html>

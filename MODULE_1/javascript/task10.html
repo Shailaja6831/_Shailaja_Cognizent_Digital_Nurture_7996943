@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 10</title>
+</head>
+<body>
+
+<h2>Modern JavaScript</h2>
+
+<script>
+    function showEvent(name = "Music Night") {
+        console.log(name);
+    }
+
+    const event = {
+        eventName: "Food Festival",
+        eventDate: "10-Aug-2026"
+    };
+
+    const { eventName, eventDate } = event;
+
+    console.log(eventName);
+    console.log(eventDate);
+
+    const events = ["Music", "Sports"];
+
+    const clonedEvents = [...events];
+
+    console.log(clonedEvents);
+
+    showEvent();
+</script>
+
+</body>
+</html>

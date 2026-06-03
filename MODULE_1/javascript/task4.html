@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 4</title>
+</head>
+<body>
+
+<h2>Event Functions</h2>
+
+<script>
+    function addEvent(name) {
+        console.log(name + " added");
+    }
+
+    function registerUser(user) {
+        console.log(user + " registered");
+    }
+
+    function filterEventsByCategory(events, callback) {
+        return events.filter(callback);
+    }
+
+    function registrationCounter() {
+        let count = 0;
+
+        return function() {
+            count++;
+            return count;
+        };
+    }
+
+    const counter = registrationCounter();
+
+    console.log(counter());
+    console.log(counter());
+
+    addEvent("Music Night");
+    registerUser("Shilaja");
+
+    const events = ["Music", "Sports", "Music"];
+
+    const result = filterEventsByCategory(
+        events,
+        event => event === "Music"
+    );
+
+    console.log(result);
+</script>
+
+</body>
+</html>

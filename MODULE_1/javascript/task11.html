@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 11</title>
+    <style>
+        .error{
+            color:red;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Event Registration</h2>
+
+<form id="regForm">
+    Name: <input type="text" name="name"><br><br>
+    Email: <input type="email" name="email"><br><br>
+
+    <select name="event">
+        <option value="">Select Event</option>
+        <option>Music Night</option>
+        <option>Food Festival</option>
+    </select>
+
+    <br><br>
+
+    <button type="submit">Register</button>
+
+    <p id="error" class="error"></p>
+</form>
+
+<script>
+    document.getElementById("regForm").addEventListener("submit", function(event){
+
+        event.preventDefault();
+
+        let form = event.target;
+
+        let name = form.elements["name"].value;
+        let email = form.elements["email"].value;
+        let selectedEvent = form.elements["event"].value;
+
+        if(name === "" || email === "" || selectedEvent === ""){
+            document.getElementById("error").textContent =
+            "All fields are required";
+        }
+        else{
+            document.getElementById("error").textContent =
+            "Registration Successful";
+        }
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 7</title>
+</head>
+<body>
+
+<h2>Community Events</h2>
+
+<div id="eventContainer"></div>
+
+<button onclick="register()">Register</button>
+<button onclick="cancel()">Cancel</button>
+
+<script>
+    const container = document.querySelector("#eventContainer");
+
+    const card = document.createElement("div");
+    card.textContent = "Music Night";
+
+    container.appendChild(card);
+
+    function register() {
+        card.textContent = "Registered for Music Night";
+    }
+
+    function cancel() {
+        card.textContent = "Registration Cancelled";
+    }
+</script>
+
+</body>
+</html>
